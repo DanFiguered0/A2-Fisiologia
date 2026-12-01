@@ -1,0 +1,2504 @@
+{
+  "etapa": "6.10",
+  "recursos": [
+    {
+      "id": "A2-2-004",
+      "questoes": [
+        "A2-2-004"
+      ],
+      "caminho": "documentacao/visuais/A2-2-004.png",
+      "origem": [
+        {
+          "arquivo": "Provas A2_261029_211515.pdf",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        852,
+        488
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Original desfocado e anotado; não exibir.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "776bd911fbc1b76b1ac23d33a9a43d1f77c1861509dac322fd19a621da95170e"
+    },
+    {
+      "id": "A2-2-004",
+      "questoes": [
+        "A2-2-004"
+      ],
+      "caminho": "assets/visuais/originais/A2-2-004.png",
+      "origem": [
+        {
+          "arquivo": "Provas A2_261029_211515.pdf",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        1400,
+        919
+      ],
+      "status": "conferido visualmente",
+      "observacao": "Reconstrução de curva de reabsorção apenas; original desfocado não permite confirmar limiar numérico nem curvas adicionais. Platô nominal 375 mg/min preservado. Validação de fidelidade parcial.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "a0aae6c2d19dc1fea16f7e2f738fec98cf3029c048a27ace0ce867c65b33f865"
+    },
+    {
+      "id": "ED-FSR-003",
+      "questoes": [
+        "ED-FSR-003"
+      ],
+      "caminho": "assets/visuais/originais/ED-FSR-003.png",
+      "origem": [
+        {
+          "arquivo": "FSR e Filtração Glomerular.docx",
+          "paginas": [
+            1
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        675,
+        461
+      ],
+      "status": "conferido visualmente",
+      "observacao": "Recorte original.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "2bab315e060b14ecf82ddbbd18c7c6e017ff15a8e2b4d6e0a5ce659b27d772b9"
+    },
+    {
+      "id": "ED-FSR-004_recorte",
+      "questoes": [
+        "ED-FSR-004"
+      ],
+      "caminho": "assets/visuais/originais/ED-FSR-004_recorte.png",
+      "origem": [
+        {
+          "arquivo": "FSR e Filtração Glomerular.docx",
+          "paginas": [
+            1
+          ]
+        }
+      ],
+      "finalidade": "Exclusivo da fundamentação apresentada após a resposta",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        505,
+        565
+      ],
+      "status": "conferido visualmente",
+      "observacao": "Esquema completo com resultados impressos.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "fundamentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "401437e36d0ec1c553bafd97cebbf8e490357b0ee34a161303246b6b77eb84f4"
+    },
+    {
+      "id": "ED-PT-004_recorte",
+      "questoes": [
+        "ED-PT-004"
+      ],
+      "caminho": "assets/visuais/originais/ED-PT-004_recorte.png",
+      "origem": [
+        {
+          "arquivo": "Processos Tubulares.docx",
+          "paginas": [
+            1
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        645,
+        470
+      ],
+      "status": "conferido visualmente",
+      "observacao": "Recorte original.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "3f541189b69164de50e20acc4ec4063244f34542335d3b10a0f749f7763be4bd"
+    },
+    {
+      "id": "LIV-007-009",
+      "questoes": [
+        "LIV-007",
+        "LIV-008",
+        "LIV-009"
+      ],
+      "caminho": "assets/visuais/originais/LIV-007-009.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            3
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        395,
+        419
+      ],
+      "status": "conferido visualmente",
+      "observacao": "",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "e39ae6648065763715d7f571f18009ece5fa70bf03b369579a1593c40aa67f8b"
+    },
+    {
+      "id": "LIV-019",
+      "questoes": [
+        "LIV-019"
+      ],
+      "caminho": "assets/visuais/originais/LIV-019.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        741,
+        444
+      ],
+      "status": "conferido visualmente",
+      "observacao": "",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "0a0c9aa1cbef117b0733166b2ec08c895ee021a7809826ce50082f9cafd1ed11"
+    },
+    {
+      "id": "LIV-059-062",
+      "questoes": [
+        "LIV-059",
+        "LIV-060",
+        "LIV-061",
+        "LIV-062"
+      ],
+      "caminho": "assets/visuais/originais/LIV-059-062.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            10
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            10
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            10
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            10
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        459,
+        349
+      ],
+      "status": "conferido visualmente",
+      "observacao": "",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "dcdd1d9c2cb4b31c711ec48162c6e6692275413af61b6485324718a4a591147c"
+    },
+    {
+      "id": "LIV-040",
+      "questoes": [
+        "LIV-040"
+      ],
+      "caminho": "assets/visuais/originais/LIV-040.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            7
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        383,
+        314
+      ],
+      "status": "conferido visualmente",
+      "observacao": "Novo recorte integral da página 7, razões 3,0; 4,0; 100.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "bfd94d6cae0e4bc7f54ce3d701189ca074bbd6e0a501e24fbf0ce9152a45d3ad"
+    },
+    {
+      "id": "LIV-098",
+      "questoes": [
+        "LIV-098"
+      ],
+      "caminho": "assets/visuais/originais/LIV-098.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            13,
+            14
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        588,
+        369
+      ],
+      "status": "conferido visualmente",
+      "observacao": "",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "a06f3a50bd340fdfc0c50c584875dbf543db74d3aadc6f33ba7e1a9d7fc41412"
+    },
+    {
+      "id": "LIV-110-111",
+      "questoes": [
+        "LIV-110",
+        "LIV-111"
+      ],
+      "caminho": "assets/visuais/originais/LIV-110-111.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            15
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            15
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        578,
+        649
+      ],
+      "status": "conferido visualmente",
+      "observacao": "",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "9ffd5735e8e2954ee44464f582cfa9e842deffc5108611c848659629b0dad728"
+    },
+    {
+      "id": "LIV-025_tabela",
+      "questoes": [
+        "LIV-025"
+      ],
+      "caminho": "documentacao/visuais/LIV-025_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        400,
+        190
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "7144fd02b6891a5ddd36ee2a8bc45daa6f12e75d266d0d9ebc1323b6257a7570"
+    },
+    {
+      "id": "LIV-027_tabela",
+      "questoes": [
+        "LIV-027"
+      ],
+      "caminho": "documentacao/visuais/LIV-027_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        425,
+        210
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "f83484319c241ae05435bcbc922e704a30582003cfd9580b5d827700d38f1154"
+    },
+    {
+      "id": "LIV-028_tabela",
+      "questoes": [
+        "LIV-028"
+      ],
+      "caminho": "documentacao/visuais/LIV-028_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            5,
+            6
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        385,
+        165
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "2c1ad5a912034bd1aafc0c97570c3edb37df4d9855ad7c41bede2f50977ffbdd"
+    },
+    {
+      "id": "LIV-033_tabela",
+      "questoes": [
+        "LIV-033"
+      ],
+      "caminho": "documentacao/visuais/LIV-033_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        385,
+        165
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "d525c3dfb48a7fd39fade9966ca7ec7296b3153f3118c098ea0fe328a2d7f138"
+    },
+    {
+      "id": "LIV-038_tabela",
+      "questoes": [
+        "LIV-038"
+      ],
+      "caminho": "documentacao/visuais/LIV-038_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            7
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        370,
+        162
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "2cafa5223df360aa319eb82d5543ff944de96a5d74191a114e521e9391cb214c"
+    },
+    {
+      "id": "LIV-039_tabela",
+      "questoes": [
+        "LIV-039"
+      ],
+      "caminho": "documentacao/visuais/LIV-039_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            7
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        385,
+        160
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "e3c95e10068b99e889fa8293bf4d5b278e5d1c2b57d4da3b521e9885ee2703dd"
+    },
+    {
+      "id": "LIV-042_tabela",
+      "questoes": [
+        "LIV-042"
+      ],
+      "caminho": "documentacao/visuais/LIV-042_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            7,
+            17
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        628,
+        285
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "10344d795a67eeead8a232f689a214ab497a9e5fe107916c66edcb4a66b5fa45"
+    },
+    {
+      "id": "LIV-043_tabela",
+      "questoes": [
+        "LIV-043"
+      ],
+      "caminho": "documentacao/visuais/LIV-043_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            7,
+            17
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        669,
+        146
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "5e2b2ac90dd318b123662af2237a1e14bb4266538557af63243557d31d611de8"
+    },
+    {
+      "id": "LIV-044_tabela",
+      "questoes": [
+        "LIV-044"
+      ],
+      "caminho": "documentacao/visuais/LIV-044_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            8
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        401,
+        174
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "be7e5ee580349c67bbfbdff817d6b7446ca6e0049737043f3db853e4e6a1fc5b"
+    },
+    {
+      "id": "LIV-047_tabela",
+      "questoes": [
+        "LIV-047"
+      ],
+      "caminho": "documentacao/visuais/LIV-047_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            8
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        395,
+        171
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "28640ef268b127b8abc7991949a3d9ef071c12cee95c33b466280dfb68624c1f"
+    },
+    {
+      "id": "LIV-051_tabela",
+      "questoes": [
+        "LIV-051"
+      ],
+      "caminho": "documentacao/visuais/LIV-051_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            9
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        459,
+        192
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "2bfa57f0cc6bad8e559dc73d1fd774cd727ca64e729987c14648c30e92c2bc4c"
+    },
+    {
+      "id": "LIV-057_tabela",
+      "questoes": [
+        "LIV-057"
+      ],
+      "caminho": "documentacao/visuais/LIV-057_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            9
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        512,
+        279
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "85dbc795264c48245359be298f015a9f592074a86d41a1fe62f43a17d4a50f9b"
+    },
+    {
+      "id": "LIV-065_tabela",
+      "questoes": [
+        "LIV-065"
+      ],
+      "caminho": "documentacao/visuais/LIV-065_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            10
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        494,
+        221
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "5bbe9721190531bcd979ecccb036a5afe9bb5e5d888c0fc7630b09c833fab1e5"
+    },
+    {
+      "id": "LIV-069_tabela",
+      "questoes": [
+        "LIV-069"
+      ],
+      "caminho": "documentacao/visuais/LIV-069_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            11
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        430,
+        174
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "2b72f736cddac2236d74a3cc40f6215b8103ddd0664c2e8c4b1f6b20e8834f84"
+    },
+    {
+      "id": "LIV-076_tabela",
+      "questoes": [
+        "LIV-076"
+      ],
+      "caminho": "documentacao/visuais/LIV-076_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            11
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        482,
+        204
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "dc99a5dbff06c9bdb3c962b8cff338516a920a7f3ec1f97566d53a33aa14f940"
+    },
+    {
+      "id": "LIV-079-083_tabela",
+      "questoes": [
+        "LIV-079",
+        "LIV-080",
+        "LIV-081",
+        "LIV-082",
+        "LIV-083"
+      ],
+      "caminho": "documentacao/visuais/LIV-079-083_tabela.png",
+      "origem": [
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            12
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            12
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            12
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            12
+          ]
+        },
+        {
+          "arquivo": "Questões fisiologia_261029_211635.pdf",
+          "paginas": [
+            12
+          ]
+        }
+      ],
+      "finalidade": "Referência documental não exibida ao estudante",
+      "exibir_antes_resposta": false,
+      "dimensoes": [
+        436,
+        186
+      ],
+      "status": "preservado como referência documental",
+      "observacao": "Fotografia histórica; usar exclusivamente tabela estruturada. Alguns recortes são parciais.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "documentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": false,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "22a046c19f055b86228d51691657479a1f71e4a168f6cbf564c3310e52585a4d"
+    },
+    {
+      "id": "tabela-A2-2-001",
+      "questoes": [
+        "A2-2-001"
+      ],
+      "caminho": "assets/tabelas/A2-2-001.json",
+      "origem": {
+        "arquivo": "Provas A2_261029_211515.pdf",
+        "paginas": [
+          4
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "1d0a1117893bc5a08e30a59192a550b75377b0e37ebaa30a3e1d8d5ec9ada684"
+    },
+    {
+      "id": "tabela-A2-2-007",
+      "questoes": [
+        "A2-2-007"
+      ],
+      "caminho": "assets/tabelas/A2-2-007.json",
+      "origem": {
+        "arquivo": "Provas A2_261029_211515.pdf",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "5d4357568b312b0767670a5253892bc2047d28778559da659eb78577c7420237"
+    },
+    {
+      "id": "tabela-A2-2-011",
+      "questoes": [
+        "A2-2-011"
+      ],
+      "caminho": "assets/tabelas/A2-2-011.json",
+      "origem": {
+        "arquivo": "Provas A2_261029_211515.pdf",
+        "paginas": [
+          8
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "7b298fd645a4a3ba6b49682076853fd6bd1d6580a589b9a4e107f85b1c97e74e"
+    },
+    {
+      "id": "tabela-LIV-013",
+      "questoes": [
+        "LIV-013"
+      ],
+      "caminho": "assets/tabelas/LIV-013.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          3,
+          20
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "f79115c3fe92b357069098ab8788b3747b047e39ab46dff043ee0fa2c05006df"
+    },
+    {
+      "id": "tabela-LIV-014",
+      "questoes": [
+        "LIV-014"
+      ],
+      "caminho": "assets/tabelas/LIV-014.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          3,
+          20
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "932a5002c6166700e1ca4c089962299a401526f12c726975239fba30d0be1fea"
+    },
+    {
+      "id": "tabela-LIV-015",
+      "questoes": [
+        "LIV-015"
+      ],
+      "caminho": "assets/tabelas/LIV-015.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          4
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "bb78d8a60cec0a86f0115bcda1bb5e486f96cee88bc44cafae1c3454429219a2"
+    },
+    {
+      "id": "tabela-LIV-016",
+      "questoes": [
+        "LIV-016"
+      ],
+      "caminho": "assets/tabelas/LIV-016.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          4
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "32f4acdae8ea373a66a891d96e689b0af6815a640a0094d72aebe93828d478a3"
+    },
+    {
+      "id": "tabela-LIV-017",
+      "questoes": [
+        "LIV-017"
+      ],
+      "caminho": "assets/tabelas/LIV-017.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          4
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "e74175bee80234a24e42ac9bb620b8408839f57435f92a8cf988654b27a7a63b"
+    },
+    {
+      "id": "tabela-LIV-025",
+      "questoes": [
+        "LIV-025"
+      ],
+      "caminho": "assets/tabelas/LIV-025.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          5
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "a0d6298b2c447cd87b1833f37c94fbd49c662a716b30adb5b4f195600fbb014a"
+    },
+    {
+      "id": "tabela-LIV-027",
+      "questoes": [
+        "LIV-027"
+      ],
+      "caminho": "assets/tabelas/LIV-027.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          5
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "e7d3dbe7bb64d69f7e0a1fa45b0776b26a6b8e921f2a03ea7667603cd95c3b23"
+    },
+    {
+      "id": "tabela-LIV-028",
+      "questoes": [
+        "LIV-028"
+      ],
+      "caminho": "assets/tabelas/LIV-028.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          5,
+          6
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "06226af73a389a25b43b2f3664e35c8e0c6bbb6e61075a830a53e57d041ac34b"
+    },
+    {
+      "id": "tabela-LIV-033",
+      "questoes": [
+        "LIV-033"
+      ],
+      "caminho": "assets/tabelas/LIV-033.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          6
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "09a1adb3ac06f17e5a610b58ffb7d9b0d672c6035d188bba50bb543995119a1b"
+    },
+    {
+      "id": "tabela-LIV-038",
+      "questoes": [
+        "LIV-038"
+      ],
+      "caminho": "assets/tabelas/LIV-038.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          7
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "6d90fb807f960fe6e4aff854e06237fee5c673efe3ab7855cd2909e3357561b6"
+    },
+    {
+      "id": "tabela-LIV-039",
+      "questoes": [
+        "LIV-039"
+      ],
+      "caminho": "assets/tabelas/LIV-039.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          7
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "89948f6008b6dd4dc39b011b2806348f9f2583bca04636c47a3c1a45342cd4a6"
+    },
+    {
+      "id": "tabela-LIV-042",
+      "questoes": [
+        "LIV-042"
+      ],
+      "caminho": "assets/tabelas/LIV-042.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          7,
+          17
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "ae1c80babd85d7837433f473d56b74fe8a17030603acfe93670423a698cdcd73"
+    },
+    {
+      "id": "tabela-LIV-043",
+      "questoes": [
+        "LIV-043"
+      ],
+      "caminho": "assets/tabelas/LIV-043.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          7,
+          17
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "7380fe3cf16873cfdddf101215137146b36193e4afc1a1e2e7e6c685f23e1de8"
+    },
+    {
+      "id": "tabela-LIV-044",
+      "questoes": [
+        "LIV-044"
+      ],
+      "caminho": "assets/tabelas/LIV-044.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          8
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "d42972859797e92be534d24de085636273fe95b2d052b77928cb27dfd6791acb"
+    },
+    {
+      "id": "tabela-LIV-047",
+      "questoes": [
+        "LIV-047"
+      ],
+      "caminho": "assets/tabelas/LIV-047.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          8
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "f866a77c969aeadccd79bcf47a89aac51aa1674609687fa73ea74315d8c62465"
+    },
+    {
+      "id": "tabela-LIV-051",
+      "questoes": [
+        "LIV-051"
+      ],
+      "caminho": "assets/tabelas/LIV-051.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          9
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "a03cb88eb0c4ddfa9a1b4efb4b4a97226fddae525c9ec47467e4d396f451f740"
+    },
+    {
+      "id": "tabela-LIV-057",
+      "questoes": [
+        "LIV-057"
+      ],
+      "caminho": "assets/tabelas/LIV-057.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          9
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "7ba587d4449b334147c84d74f1966326cf8548a7f726c1af36302beb8c45faa1"
+    },
+    {
+      "id": "tabela-LIV-065",
+      "questoes": [
+        "LIV-065"
+      ],
+      "caminho": "assets/tabelas/LIV-065.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          10
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "6e90c75dcfdace891476b376b74aa5d72e7a2ebb2cf26fba7c804b66641dc544"
+    },
+    {
+      "id": "tabela-LIV-069",
+      "questoes": [
+        "LIV-069"
+      ],
+      "caminho": "assets/tabelas/LIV-069.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          11
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "4be59674cab7be7f5b31a8fdbe65569adec9a05874a58f28dc170855a6f2c8e5"
+    },
+    {
+      "id": "tabela-LIV-076",
+      "questoes": [
+        "LIV-076"
+      ],
+      "caminho": "assets/tabelas/LIV-076.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          11
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "e11d4ee726ff64b9556d3b2027d796fd5fdf33cf2a2b97a6e18c856e4348ed44"
+    },
+    {
+      "id": "tabela-LIV-079-083",
+      "questoes": [
+        "LIV-079",
+        "LIV-080",
+        "LIV-081",
+        "LIV-082",
+        "LIV-083"
+      ],
+      "caminho": "assets/tabelas/LIV-079-083.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          12
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "0c9b36968aa5cf70abaa0b7da3807f33fd5b0eaba6d185e24a155f6ad6f0bc8f"
+    },
+    {
+      "id": "tabela-LIV-086",
+      "questoes": [
+        "LIV-086"
+      ],
+      "caminho": "assets/tabelas/LIV-086.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          12
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "bd7ae8d7b1fd5ff67bba55103485b87d9bc03368612ac54c35767f374daf0e57"
+    },
+    {
+      "id": "tabela-LIV-099",
+      "questoes": [
+        "LIV-099"
+      ],
+      "caminho": "assets/tabelas/LIV-099.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          14
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "bbd4a1be9f55405996b05fa3cfe54f05e195630538b789d7796557cc6ebaf8a4"
+    },
+    {
+      "id": "tabela-LIV-102",
+      "questoes": [
+        "LIV-102"
+      ],
+      "caminho": "assets/tabelas/LIV-102.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          14
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "7c129565320c12306a30f7d5613a2d01d130904c5ec49251826b7969ed3cc85b"
+    },
+    {
+      "id": "tabela-ADIC-005",
+      "questoes": [
+        "ADIC-005"
+      ],
+      "caminho": "assets/tabelas/ADIC-005.json",
+      "origem": {
+        "arquivo": "Questões fisiologia_261029_211635.pdf",
+        "paginas": [
+          19
+        ]
+      },
+      "finalidade": "Obrigatório para resolução da questão",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "d7f88c63d73125de2e39bbadd696df48d38b39a3847fec6f426fbbb3932b5da0"
+    },
+    {
+      "id": "ED-FSR-004_resolucao",
+      "questoes": [
+        "ED-FSR-004"
+      ],
+      "caminho": "assets/visuais/originais/ED-FSR-004_resolucao.png",
+      "origem": [
+        {
+          "arquivo": "FSR e Filtração Glomerular.docx",
+          "paginas": [
+            1
+          ]
+        }
+      ],
+      "finalidade": "Obrigatório para resolução da questão",
+      "exibir_antes_resposta": true,
+      "dimensoes": [
+        505,
+        565
+      ],
+      "status": "conferido visualmente",
+      "observacao": "Resultados PCG, TFG e FSR ocultados; geometria original preservada.",
+      "direitos": "Estudo pessoal; publicação pública condicionada à autorização ou substituição original adequada.",
+      "momento": "resolucao",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "e955cdf982a91207583c6f8b1d170bb8e3056422f9c6ce5d279b45a0c671e22b"
+    },
+    {
+      "id": "A2-2-011_resposta",
+      "questoes": [
+        "A2-2-011"
+      ],
+      "caminho": "assets/tabelas/A2-2-011_resposta.json",
+      "origem": {
+        "arquivo": "Provas A2_261029_211515.pdf",
+        "paginas": [
+          8
+        ]
+      },
+      "finalidade": "Exclusivo da fundamentação apresentada após a resposta",
+      "status": "estrutura recuperada da versão vigente; conferência célula a célula não certificada",
+      "direitos": "Dados estruturados para estudo; verificar direitos da questão original antes de publicação.",
+      "exibir_antes_resposta": false,
+      "momento": "fundamentacao",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "sha256": "cc6faac04abe404504d433eba9aa7867c1c07fa61040dd2ba02961ba1c895e1a"
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-001_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 4,
+      "questoes": [
+        "INED-001"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Marcador X sobre Na+/K+ ATPase; identificação impressa mantida, questão avalia consequência funcional, não identificação.",
+      "largura_px": 1330,
+      "altura_px": 780,
+      "sha256": "02ed53ef88684d25285cd9321977a0c77bd4cc1300befd0a61112b84820bf3a7",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-001_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 4,
+      "questoes": [
+        "INED-001"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Marcador X sobre Na+/K+ ATPase; identificação impressa mantida, questão avalia consequência funcional, não identificação.",
+      "largura_px": 1330,
+      "altura_px": 780,
+      "sha256": "f4ae30bfc1330f69e6ab4660dbc3e7b269b557fac7ffd26875ba0fa14ec82c93",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-002_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 5,
+      "questoes": [
+        "INED-002"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "DUOX permanece identificada; questão avalia consequências da redução de H₂O₂.",
+      "largura_px": 1330,
+      "altura_px": 760,
+      "sha256": "b4cceb8dd4e988df7447c7cc964d56079811a1fa731474079888691ff97089be",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-002_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 5,
+      "questoes": [
+        "INED-002"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "DUOX permanece identificada; questão avalia consequências da redução de H₂O₂.",
+      "largura_px": 1330,
+      "altura_px": 760,
+      "sha256": "3caad81efe31e430008bdc3f056deffee4c96692c86ef0a5df29789b2f8206b9",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-003_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 6,
+      "questoes": [
+        "INED-003"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Lisossomo identificado na figura; questão avalia consequência da perda de proteólise.",
+      "largura_px": 1330,
+      "altura_px": 760,
+      "sha256": "33fe5200f4f21e912e9721e3e14c977c2853905779cd05c7f6acec509da88bc1",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-003_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 6,
+      "questoes": [
+        "INED-003"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Lisossomo identificado na figura; questão avalia consequência da perda de proteólise.",
+      "largura_px": 1330,
+      "altura_px": 760,
+      "sha256": "82438985f899d26a411d25584d8b574434e9c08300cd72256db3d8f783c2c906",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-004_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 8,
+      "questoes": [
+        "INED-004"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 970,
+      "altura_px": 680,
+      "sha256": "713182611b17d5147140067cd41a166a45021cad2c256dec4a3d9f8e8c921571",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-004_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 8,
+      "questoes": [
+        "INED-004"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 970,
+      "altura_px": 680,
+      "sha256": "2c3b598d33a0fc9f106ebabc161a9b02c08e6d8feb37fd6189ec3b4e6de88f98",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-005_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 8,
+      "questoes": [
+        "INED-005"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 780,
+      "altura_px": 720,
+      "sha256": "95db988854331246a3a93fa6b948bc7edfae2c9709fd3fd947a003e1355ceff2",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-006_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 10,
+      "questoes": [
+        "INED-006"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 921,
+      "altura_px": 171,
+      "sha256": "92cebd88d50d7a9da9347b382de3abb4d98875a6d6d50711037263436260b948",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-007_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 11,
+      "questoes": [
+        "INED-007"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 994,
+      "altura_px": 976,
+      "sha256": "5a321ac0af450fa02d684867913d5bbe886d4d463b4d399a60f07a3b72026a6f",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-007_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 11,
+      "questoes": [
+        "INED-007"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 994,
+      "altura_px": 976,
+      "sha256": "13ab4bff86749b19bd1944dc757144266f0552573e5de539d7cb0024cc1c77d3",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/tireoide/INED-011_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Tireoide.pdf 2(1).pdf",
+      "pagina": 10,
+      "questoes": [
+        "INED-011"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1210,
+      "altura_px": 619,
+      "sha256": "0b3bde808aef65d72d96a53a0271dd801d1895952692f25affe6e3071c9a7934",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-017_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 5,
+      "questoes": [
+        "INED-017"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Robbins Basic Pathology, 8ª ed., Elsevier, conforme crédito da figura; estudo pessoal; publicação pública condicionada a autorização/licença",
+      "tratamento": "painéis recortados e numerados; legendas de resposta omitidas",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 675,
+      "altura_px": 870,
+      "sha256": "aeb61252eeda2d0d9fa951edfb898f238c3b685454850cac54a7e771082982ca",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-017_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 5,
+      "questoes": [
+        "INED-017"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte sem alteração científica",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 715,
+      "altura_px": 1130,
+      "sha256": "a1c60f14312681107c670f0092ba4d62df0523b12c2916bd8405eb66ae8506ff",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-018_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 7,
+      "questoes": [
+        "INED-018"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte sem alteração científica",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 576,
+      "altura_px": 702,
+      "sha256": "a7a24ed3313c2fd8e910ab49a16e96fa3cbedf772291e0ed4b3bbc9053d93f31",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-018_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 7,
+      "questoes": [
+        "INED-018"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte sem alteração científica",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1389,
+      "altura_px": 1028,
+      "sha256": "46d3c753ff9a905e3ad3f3af54ca56d2ea9dda96bf1cab120b6eca45215de02b",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-020_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 9,
+      "questoes": [
+        "INED-020"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte sem alteração científica",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Recorte inferior contém fragmentos de legendas; etapa X e endotélio legíveis.",
+      "largura_px": 1361,
+      "altura_px": 1007,
+      "sha256": "c4b7ebfbcd2289726c274bbdb34f74c1346b60f2f9ffb211c83d77f763299819",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-020_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 9,
+      "questoes": [
+        "INED-020"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte; ocultação de legendas reveladoras e marcadores neutros",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Recorte inferior contém fragmentos de legendas; etapa X e endotélio legíveis.",
+      "largura_px": 900,
+      "altura_px": 462,
+      "sha256": "200e50560083e3b49261617c02f74810b45208cddf43a26dccbc26c021a53dec",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-022_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 16,
+      "questoes": [
+        "INED-022"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte; ocultação de legendas reveladoras e marcadores neutros",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1019,
+      "altura_px": 764,
+      "sha256": "6f453c9c0dc07f1dfeed86f62f7ae71e6a23de43b57e701bbb49304f6f3d9877",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-022_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 16,
+      "questoes": [
+        "INED-022"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada",
+      "tratamento": "recorte sem alteração científica",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1019,
+      "altura_px": 764,
+      "sha256": "01a0219bfcd687508254e10f93109934ecceccb5660ccf34221f57f300809004",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-021_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 12,
+      "questoes": [
+        "INED-021"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada a autorização/licença; titularidade não verificada.",
+      "tratamento": "Recorte da imagem celular; tabela experimental preservada como base da interpretação.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Marca Getty Images preservada; não autorizada para publicação pública.",
+      "largura_px": 621,
+      "altura_px": 507,
+      "sha256": "d5afbe0055aa084791845ad98e202dd27f9d175fe19a7455b939c650a749a5db",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-023_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 21,
+      "questoes": [
+        "INED-023"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada a autorização/licença; Elsevier, Robbins Basic Pathology 8e, conforme crédito da figura.",
+      "tratamento": "Recorte com marcadores e ocultação de anotações farmacológicas e caixas de efeitos; vias e produtos preservados.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1191,
+      "altura_px": 852,
+      "sha256": "502d94ccc4ec1f875c008201efc72fcf4cce6441c6b575bd69abfdfaad83e833",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/AA_p21_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 21,
+      "questoes": [
+        "INED-023",
+        "INED-024"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada a autorização/licença; Elsevier, Robbins Basic Pathology 8e, conforme crédito da figura.",
+      "tratamento": "Recorte original completo, compartilhado.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1191,
+      "altura_px": 852,
+      "sha256": "93b16e4e914eb758cd85a1576844e1871cd9d872c5a33f94f7a6d707c4c344eb",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/inflamacao/INED-024_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Aula 6- INFLAMAÇÃO AGUDA.pdf(1).pdf",
+      "pagina": 21,
+      "questoes": [
+        "INED-024"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada a autorização/licença; Elsevier, Robbins Basic Pathology 8e, conforme crédito da figura.",
+      "tratamento": "Recorte com marcadores e ocultação de anotações farmacológicas e caixas de efeitos; vias e produtos preservados.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1191,
+      "altura_px": 852,
+      "sha256": "5ec1f7fa1192a2bf3d2de6d67a8ef6a689c1566c5df376a361f776de2bd1ad02",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/suprarrenais/INED-031_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 3,
+      "questoes": [
+        "INED-031"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada à autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte histológico e tabela original (Silverthorn, 2017).",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 837,
+      "altura_px": 714,
+      "sha256": "d02675bdb67c7750d8b7ed9b50eedf3d2a5baf82919307e20d3426dccb928fb5",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/suprarrenais/INED-031_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 3,
+      "questoes": [
+        "INED-031"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada à autorização ou licença; titularidade não verificada.",
+      "tratamento": "Coluna de produtos hormonais ocultada; regiões histológicas preservadas.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 837,
+      "altura_px": 714,
+      "sha256": "3d9d9e62e78fcf1615e83e4126ecd48397d25213f295441916ffdaa76681953e",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/suprarrenais/INED-033_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 6,
+      "questoes": [
+        "INED-033"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada à autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte do eixo hormonal original.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 765,
+      "altura_px": 774,
+      "sha256": "d48fa776692adf75296f3c938633fbd6d42310dbbdb47ad552af730f9206c89e",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/suprarrenais/INED-033_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 6,
+      "questoes": [
+        "INED-033"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada à autorização ou licença; titularidade não verificada.",
+      "tratamento": "Identificação do ACTH substituída por X; conexões do eixo preservadas.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 765,
+      "altura_px": 774,
+      "sha256": "0e5e51629e7943381007a8cb324b3cc5aa1526a371e2cf51ecb05c9f7ab24e7b",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/suprarrenais/INED-034_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 6,
+      "questoes": [
+        "INED-034"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública condicionada à autorização ou licença; titularidade não verificada.",
+      "tratamento": "Gráfico original (Sato, 2021), eixos e legendas preservados; valores experimentais pertencem ao enunciado.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1890,
+      "altura_px": 825,
+      "sha256": "25960eac49a1b06805324843fb6b5965d7f77198d00ddeff656e6c0e87d6737f",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/cushing/INED-039_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 15,
+      "questoes": [
+        "INED-039"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte abdominal sem legenda diagnóstica ou rosto; Silverthorn, 2017.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 631,
+      "altura_px": 429,
+      "sha256": "c4957be000c1cf6767cb7f7bd53766572f3f0596ccf196ecce1a895a27871440",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/cushing/INED-040_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 14,
+      "questoes": [
+        "INED-040"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Três painéis originais reorganizados e numerados, sem títulos etiológicos; Kumar, 2021.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Painéis mantêm rótulos anatômicos e mecanismos; resposta exige classificação e feedback.",
+      "largura_px": 511,
+      "altura_px": 993,
+      "sha256": "8432d5f0301544d001dc843af574c77db6293b8f42f7f9f4d8b9008cc57530a1",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/cushing/Cushing_etiologias_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 14,
+      "questoes": [
+        "INED-040",
+        "INED-045"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Esquema completo original; Kumar, 2021.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Painéis mantêm rótulos anatômicos e mecanismos; resposta exige classificação e feedback.",
+      "largura_px": 1033,
+      "altura_px": 659,
+      "sha256": "8976458e21eb8a4a93649821658957f444ce4fb1e9c8f6035a82e744ce5412ba",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/cushing/INED-045_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Síndrome de Cushing (2).pdf(1).pdf",
+      "pagina": 14,
+      "questoes": [
+        "INED-045"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Painel hipofisário original sem título diagnóstico; Kumar, 2021.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "observacao_validacao": "Painel explicita origem hipofisária; resposta exige integração fisiopatológica.",
+      "largura_px": 511,
+      "altura_px": 279,
+      "sha256": "cfac3ceeda1df02db68ca3a2c6876d9d48b6f91dc7324e33e900ba5ccdd864d5",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/endocrino/INED-049_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Sistema Endócrino.pdf(1).pdf",
+      "pagina": 9,
+      "questoes": [
+        "INED-049"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte integral da via de receptor de membrana; explicações impressas reservadas ao pós-resposta.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 690,
+      "altura_px": 1026,
+      "sha256": "e6bf0e9cc8092f687df0e8ccde1bc3c65f172ad63f70346b39b6b781691c9fcc",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/endocrino/INED-050_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Sistema Endócrino.pdf(1).pdf",
+      "pagina": 9,
+      "questoes": [
+        "INED-050"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte da via genômica; explicações impressas reservadas ao pós-resposta.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 885,
+      "altura_px": 969,
+      "sha256": "7324b06782b733af7017cea1d37efeaa407a615e46b27f54add1880436f5dd6a",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/endocrino/INED-054_resolucao.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Sistema Endócrino.pdf(1).pdf",
+      "pagina": 16,
+      "questoes": [
+        "INED-054"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte anatômico integral, sem respostas às intervenções experimentais.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 1425,
+      "altura_px": 1056,
+      "sha256": "a3b71a581431129e3941dc40c7532c60dd4a5a169db4d1a1ad530693cb7f1b8b",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/renal/INED-057_resolucao.png",
+      "finalidade": "obrigatório para resolução",
+      "momento": "resolucao",
+      "origem": "Aspectos Morfofuncionais dos rins.pdf(1).pdf",
+      "pagina": 3,
+      "questoes": [
+        "INED-057"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte do esquema de Curi e Procópio (2021); marcadores X e Y acrescentados acima dos respectivos néfrons.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 964,
+      "altura_px": 1152,
+      "sha256": "371470f0d8cb5064ca08d9f6afeb7cebd9c836563562627a8fb353406f20ed20",
+      "obrigatorio": true,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/renal/INED-057_fundamentacao.png",
+      "finalidade": "exclusivo da fundamentação após a resposta",
+      "momento": "fundamentacao",
+      "origem": "Aspectos Morfofuncionais dos rins.pdf(1).pdf",
+      "pagina": 9,
+      "questoes": [
+        "INED-057"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte integral do esquema vascular justamedular.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 572,
+      "altura_px": 1044,
+      "sha256": "e2472b737ca64789acefe2716700882b0b45c2144b0f25bd254cfb6e3d671eb0",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": false
+    },
+    {
+      "caminho": "assets/visuais/ineditas/renal/INED-058_ureia.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Controle Volume dos líquidos corporais.2.PDF(1).pdf",
+      "pagina": 16,
+      "questoes": [
+        "INED-058"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte do esquema de recirculação de ureia; transportadores e valores originais preservados.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 929,
+      "altura_px": 884,
+      "sha256": "61daf719235149c344ac181c729da5833f2a98296ed4b50a6d56468c9e559997",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    },
+    {
+      "caminho": "assets/visuais/ineditas/renal/INED-058_contracorrente.png",
+      "finalidade": "complementar ao enunciado",
+      "momento": "resolucao",
+      "origem": "Controle Volume dos líquidos corporais.2.PDF(1).pdf",
+      "pagina": 16,
+      "questoes": [
+        "INED-058"
+      ],
+      "status": "inspecionado visualmente; arquivo decodificado e caminho validado",
+      "direitos_autorais": "Estudo pessoal; publicação pública depende de autorização ou licença; titularidade não verificada.",
+      "tratamento": "Recorte integral do esquema de contracorrente; gradientes, unidades, setas e legendas preservados.",
+      "publicacao_publica_autorizada": false,
+      "uso_local": true,
+      "ampliacao_recomendada": true,
+      "largura_px": 978,
+      "altura_px": 1150,
+      "sha256": "fb37d53e7b359f41ed1bb6f7b8e1eb0d11f2a78fbfd59acceb13248dec0a3b36",
+      "obrigatorio": false,
+      "exibir_no_quiz": true,
+      "exibir_antes_resposta": true
+    }
+  ],
+  "limitacoes_originais": [
+    "Conferência integral célula a célula das tabelas não concluída.",
+    "Reconstrução A2-2-004 requer conferência final de fidelidade.",
+    "ED-FSR-004 contém resultados impressos; avaliar exibição antes da resposta."
+  ]
+}

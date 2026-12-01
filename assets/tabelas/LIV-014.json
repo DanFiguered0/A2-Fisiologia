@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Concentração de aldosterona no plasma",
+    "Taxa de excreção de sódio",
+    "Concentração de potássio no plasma",
+    "Fluxo de sangue renal"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↓",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↔",
+        "↔",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↑",
+        "↔",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↑",
+        "↓",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↑",
+        "↓",
+        "↓",
+        "↔"
+      ]
+    }
+  ]
+}

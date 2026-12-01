@@ -1,0 +1,66 @@
+{
+  "cabecalhos": [
+    "",
+    "FSR",
+    "TFG",
+    "Força de Starling afetada"
+  ],
+  "original": [
+    [
+      "ANG II",
+      null,
+      null,
+      null
+    ],
+    [
+      "PNA",
+      null,
+      null,
+      null
+    ],
+    [
+      "Adrenalina",
+      null,
+      null,
+      null
+    ]
+  ],
+  "campos_preenchimento": [
+    {
+      "linha": "ANG II",
+      "coluna": "FSR"
+    },
+    {
+      "linha": "ANG II",
+      "coluna": "TFG"
+    },
+    {
+      "linha": "ANG II",
+      "coluna": "Força de Starling afetada"
+    },
+    {
+      "linha": "PNA",
+      "coluna": "FSR"
+    },
+    {
+      "linha": "PNA",
+      "coluna": "TFG"
+    },
+    {
+      "linha": "PNA",
+      "coluna": "Força de Starling afetada"
+    },
+    {
+      "linha": "Adrenalina",
+      "coluna": "FSR"
+    },
+    {
+      "linha": "Adrenalina",
+      "coluna": "TFG"
+    },
+    {
+      "linha": "Adrenalina",
+      "coluna": "Força de Starling afetada"
+    }
+  ]
+}

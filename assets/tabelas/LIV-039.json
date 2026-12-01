@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Volume de fluido intracelular",
+    "Osmolaridade do fluido intracelular",
+    "Volume do fluido extracelular",
+    "Osmolaridade do fluido extracelular"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↔",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↓",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    }
+  ]
+}

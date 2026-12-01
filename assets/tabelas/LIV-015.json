@@ -1,0 +1,49 @@
+{
+  "cabecalhos": [
+    "Taxa de filtração glomerular",
+    "Resistência arteriolar aferente",
+    "Excreção de sódio"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↔",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↔",
+        "↑",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↓",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↓",
+        "↑",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↑",
+        "↓",
+        "↔"
+      ]
+    }
+  ]
+}

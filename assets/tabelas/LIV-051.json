@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Excreção de sódio na urina",
+    "Volume de fluido extracelular",
+    "Pressão arterial",
+    "Concentração de potássio no plasma"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↑",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↑",
+        "↓",
+        "↔",
+        "↔"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↔",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↔",
+        "↓",
+        "↔",
+        "↔"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↑",
+        "↔",
+        "↓",
+        "↑"
+      ]
+    }
+  ]
+}

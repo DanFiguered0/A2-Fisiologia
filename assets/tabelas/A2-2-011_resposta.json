@@ -1,0 +1,28 @@
+{
+  "cabecalhos": [
+    "",
+    "FSR",
+    "TFG",
+    "Força de Starling afetada"
+  ],
+  "linhas": [
+    [
+      "ANG II",
+      "↓",
+      "↔/↑ (moderada)",
+      "PCG ↑"
+    ],
+    [
+      "PNA",
+      "variável",
+      "↑",
+      "PCG ↑"
+    ],
+    [
+      "Adrenalina",
+      "↓",
+      "↓",
+      "PCG ↓"
+    ]
+  ]
+}

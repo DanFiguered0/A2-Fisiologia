@@ -1,0 +1,64 @@
+{
+  "cabecalhos": [
+    "Concentração de renina no plasma",
+    "Pressão arterial",
+    "Taxa de excreção urinária de sódio",
+    "Aldosterona no plasma"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↑",
+        "↓",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↑",
+        "↑",
+        "↔",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↑",
+        "↑",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↓",
+        "↑",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↓",
+        "↑",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "F",
+      "valores": [
+        "↓",
+        "↓",
+        "↑",
+        "↑"
+      ]
+    }
+  ]
+}

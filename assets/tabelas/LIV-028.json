@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Taxa de excreção de sódio",
+    "Taxa de excreção de creatinina",
+    "Depuração de creatinina",
+    "Carga filtrada de creatinina"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↔",
+        "↓50%",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↔",
+        "↔",
+        "↓50%",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↔",
+        "↔",
+        "↓75%",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↓",
+        "↓",
+        "↔",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓50%",
+        "↓"
+      ]
+    }
+  ]
+}

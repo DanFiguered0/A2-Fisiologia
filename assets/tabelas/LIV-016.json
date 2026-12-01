@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Taxa de excreção de potássio",
+    "Taxa de excreção de sódio",
+    "Concentração de aldosterona no plasma",
+    "Concentração de potássio no plasma"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↔",
+        "↑",
+        "Grande aumento (> 1 mmol/L)"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↔",
+        "↓",
+        "↑",
+        "Pequeno aumento (< 1 mmol/L)"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↑2x",
+        "↔",
+        "↑",
+        "Pequeno aumento (< 1 mmol/L)"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↑2x",
+        "↑",
+        "↓",
+        "Grande aumento (> 1 mmol/L)"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↑2x",
+        "↑",
+        "↔",
+        "Grande aumento (> 1 mmol/L)"
+      ]
+    }
+  ]
+}

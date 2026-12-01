@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Concentração de osmolaridade no plasma",
+    "Concentração de sódio no plasma",
+    "Renina no plasma",
+    "Volume de urina"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↔",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↔",
+        "↔",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↑",
+        "↑",
+        "↔",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↔"
+      ]
+    }
+  ]
+}

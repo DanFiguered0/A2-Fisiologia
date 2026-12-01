@@ -1,0 +1,29 @@
+{
+  "cabecalhos": [
+    "Produção de IGF-1",
+    "Secreção de Somatostatina",
+    "Secreção de insulina"
+  ],
+  "linhas": {
+    "A": [
+      "↑",
+      "↑",
+      "↑"
+    ],
+    "B": [
+      "↑",
+      "↑",
+      "↓"
+    ],
+    "C": [
+      "↓",
+      "↓",
+      "↔"
+    ],
+    "D": [
+      "↓",
+      "↑",
+      "↑"
+    ]
+  }
+}

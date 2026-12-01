@@ -1,0 +1,61 @@
+{
+  "cabecalhos": [
+    "Taxa de excreção de sódio",
+    "Taxa de excreção de potássio",
+    "Concentração de renina no plasma",
+    "Concentração de potássio no plasma",
+    "Pressão arterial"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↔",
+        "↔",
+        "↔",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↔",
+        "↔",
+        "↓",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↔",
+        "↑",
+        "↓",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↓",
+        "↑",
+        "↓",
+        "↔",
+        "↑"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↑",
+        "↔"
+      ]
+    }
+  ]
+}

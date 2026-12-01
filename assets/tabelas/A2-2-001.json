@@ -1,0 +1,34 @@
+{
+  "cabecalhos": [
+    "Volume do LEC",
+    "Osmolaridade plasmática",
+    "ADH",
+    "Peptídeo Natriurético Atrial"
+  ],
+  "linhas": {
+    "A": [
+      "↑",
+      "↔",
+      "↓",
+      "↑"
+    ],
+    "B": [
+      "↑",
+      "↑",
+      "↓",
+      "↑"
+    ],
+    "C": [
+      "↑",
+      "↔",
+      "↑",
+      "↓"
+    ],
+    "D": [
+      "↓",
+      "↑",
+      "↑",
+      "↓"
+    ]
+  }
+}

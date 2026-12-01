@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Sede (ingestão de água)",
+    "Volume de urina",
+    "Taxa de filtração glomerular",
+    "Resistência arteriolar aferente"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↓"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↑",
+        "↑",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↓"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↓",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    }
+  ]
+}

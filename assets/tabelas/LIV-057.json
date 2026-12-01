@@ -1,0 +1,61 @@
+{
+  "cabecalhos": [
+    "Concentração de renina no plasma",
+    "Concentração de aldosterona no plasma",
+    "Taxa de fluxo da urina",
+    "Concentração de sódio no plasma",
+    "Concentração de proteína no plasma"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↔",
+        "↔",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↔",
+        "↔",
+        "↔",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↓",
+        "↓",
+        "↔",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↓",
+        "↓",
+        "↔",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↑",
+        "↑",
+        "↓",
+        "↓",
+        "↔"
+      ]
+    }
+  ]
+}

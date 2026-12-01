@@ -1,0 +1,46 @@
+{
+  "cabecalhos": [
+    "Secreção de Aldosterona",
+    "Secreção de ADH",
+    "Volume do LEC",
+    "Osmolaridade plasmática"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↓",
+        "↓",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↓",
+        "↑",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↑",
+        "↓",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↓",
+        "↓",
+        "↑",
+        "↔"
+      ]
+    }
+  ]
+}

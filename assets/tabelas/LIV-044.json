@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Fluxo linfático no tórax",
+    "Concentração de proteína no fluido intersticial",
+    "Filtração capilar",
+    "Pressão do fluido intersticial"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↓",
+        "↑",
+        "↔",
+        "↔"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↔"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    }
+  ]
+}

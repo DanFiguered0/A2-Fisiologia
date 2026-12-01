@@ -1,0 +1,71 @@
+{
+  "cabecalhos": [
+    "Taxa de excreção de sódio",
+    "Taxa de excreção de creatinina",
+    "Concentração de creatinina no plasma",
+    "Concentração de HCO₃⁻ no plasma",
+    "Taxa de excreção de NH₄⁺"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↓",
+        "↓",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↔",
+        "↔",
+        "↑",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↔",
+        "↔",
+        "↑",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↔",
+        "↓",
+        "↑",
+        "↓",
+        "↔"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "letra": "F",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    }
+  ]
+}

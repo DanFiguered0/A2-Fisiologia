@@ -1,0 +1,55 @@
+{
+  "cabecalhos": [
+    "Fluxo de sangue renal",
+    "Taxa de filtração glomerular",
+    "Pressão hidrostática capilar glomerular",
+    "Pressão hidrostática capilar peritubular"
+  ],
+  "linhas": [
+    {
+      "letra": "A",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↔"
+      ]
+    },
+    {
+      "letra": "B",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "letra": "C",
+      "valores": [
+        "↑",
+        "↔",
+        "↔",
+        "↔"
+      ]
+    },
+    {
+      "letra": "D",
+      "valores": [
+        "↑",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "letra": "E",
+      "valores": [
+        "↑",
+        "↓",
+        "↓",
+        "↑"
+      ]
+    }
+  ]
+}

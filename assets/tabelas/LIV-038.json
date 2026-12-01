@@ -1,0 +1,64 @@
+{
+  "cabecalhos": [
+    "Excreção de ácido titulável",
+    "Excreção de NH₄⁺",
+    "Excreção de HCO₃⁻",
+    "PCO₂ do plasma"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↔",
+        "↑",
+        "↓",
+        "↔"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↓",
+        "↑",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↑",
+        "↑",
+        "↔",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↑",
+        "↑",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "F",
+      "valores": [
+        "↑",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "cabecalhos": [
+    "Concentração de HCO₃⁻ no plasma",
+    "PCO₂ no plasma",
+    "Excreção de HCO₃⁻ na urina",
+    "Excreção de NH₄⁺ na urina",
+    "Hiato aniônico plasmático"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↑",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↓",
+        "↓",
+        "↓",
+        "↑",
+        "↓"
+      ]
+    }
+  ]
+}

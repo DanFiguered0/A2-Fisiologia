@@ -1,0 +1,61 @@
+{
+  "cabecalhos": [
+    "pH do plasma",
+    "Concentração de K⁺ no plasma",
+    "Excreção de K⁺ na urina",
+    "Excreção de Na⁺ na urina",
+    "Concentração de renina no plasma"
+  ],
+  "linhas": [
+    {
+      "alternativa": "A",
+      "valores": [
+        "↑",
+        "↓",
+        "↔",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "B",
+      "valores": [
+        "↓",
+        "↓",
+        "↔",
+        "↔",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "C",
+      "valores": [
+        "↑",
+        "↓",
+        "↑",
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "alternativa": "D",
+      "valores": [
+        "↑",
+        "↑",
+        "↔",
+        "↓",
+        "↑"
+      ]
+    },
+    {
+      "alternativa": "E",
+      "valores": [
+        "↑",
+        "↑",
+        "↑",
+        "↑",
+        "↑"
+      ]
+    }
+  ]
+}
